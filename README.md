@@ -5,10 +5,11 @@ Jogo de tiro em primeira pessoa na Vila Ferro. Joga na internet, com amigos em g
 ## Baixar (Windows)
 
 1. Baixe o **[ColdSteel.zip](https://github.com/domagalskidasilva-coder/cold-steel/releases/latest/download/ColdSteel.zip)**.
-2. Extraia a pasta `Cold Steel` onde quiser. Não abra o jogo de dentro do zip.
-3. Abra `ColdSteel.exe`. Na primeira vez ele baixa o resto sozinho (cerca de 1,6 GB) e reinicia.
+2. Clique com o botão direito no zip e escolha **Extrair tudo**. O jogo não abre de dentro do zip.
+3. Entre na pasta `Cold Steel` que saiu e abra o `ColdSteel.exe`. Ele precisa dos outros arquivos da pasta: não tire ele de lá.
+4. Na primeira vez ele baixa o resto sozinho (cerca de 1,6 GB) e reinicia.
 
-O Windows pode avisar que não conhece o programa, porque o jogo não tem assinatura digital paga.
+O Windows pode avisar que não conhece o programa, porque o jogo não tem assinatura digital. Clique em **Mais informações** e em **Executar assim mesmo**.
 
 As próximas versões chegam sozinhas: o jogo confere ao abrir e baixa só o que mudou.
 
