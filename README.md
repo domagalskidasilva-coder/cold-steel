@@ -13,14 +13,13 @@ O Windows pode avisar que não conhece o programa, porque o jogo não tem assina
 
 As próximas versões chegam sozinhas: o jogo confere ao abrir e baixa só o que mudou.
 
-## Linux (Proton)
+## Baixar (Linux)
 
-1. Baixe e extraia o mesmo zip.
-2. No Steam: Jogos > Adicionar um jogo não Steam > escolha `ColdSteel.exe`.
-3. Nas propriedades dele, em Compatibilidade, marque para forçar o Proton Experimental.
-4. Abra pelo Steam.
+1. Baixe o **[ColdSteel-linux.tar.gz](https://github.com/domagalskidasilva-coder/cold-steel/releases/latest/download/ColdSteel-linux.tar.gz)** e extraia a pasta inteira.
+2. Abra o `ColdSteel.x86_64` que está dentro da pasta `Cold Steel`. Se o sistema não deixar, abra as propriedades dele e marque que pode ser executado, ou use o terminal: `chmod +x ColdSteel.x86_64 && ./ColdSteel.x86_64`.
+3. Na primeira vez ele baixa o resto sozinho (cerca de 1,6 GB) e reinicia. Depois se atualiza sozinho, como no Windows.
 
-O jogo ainda não foi testado no Linux.
+Não precisa de Proton nem de Wine. Quem já usava a versão de Windows pelo Proton deve trocar por esta.
 
 ## Jogar com amigos
 
@@ -28,7 +27,7 @@ Na tela inicial, clique em **Chamar amigo**, crie um grupo e passe o código de 
 
 ## Computador
 
-Windows 10 ou 11 de 64 bits, placa de vídeo com Vulkan e 4 GB de espaço livre.
+Windows 10 ou 11, ou Linux de 64 bits, placa de vídeo com Vulkan e 4 GB de espaço livre.
 
 ## Créditos
 
