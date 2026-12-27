@@ -7,7 +7,7 @@ Jogo de tiro em primeira pessoa na Vila Ferro. Joga na internet, com amigos em g
 1. Baixe o **[ColdSteel.zip](https://github.com/domagalskidasilva-coder/cold-steel/releases/latest/download/ColdSteel.zip)**.
 2. Clique com o botão direito no zip e escolha **Extrair tudo**. O jogo não abre de dentro do zip.
 3. Entre na pasta `Cold Steel` que saiu e abra o `ColdSteel.exe`. Ele precisa dos outros arquivos da pasta: não tire ele de lá.
-4. Na primeira vez ele baixa o resto sozinho (cerca de 1,6 GB) e reinicia.
+4. Na primeira vez ele baixa o resto sozinho (cerca de 1,7 GB) e reinicia.
 
 O Windows pode avisar que não conhece o programa, porque o jogo não tem assinatura digital. Clique em **Mais informações** e em **Executar assim mesmo**.
 
@@ -17,7 +17,7 @@ As próximas versões chegam sozinhas: o jogo confere ao abrir e baixa só o que
 
 1. Baixe o **[ColdSteel-linux.tar.gz](https://github.com/domagalskidasilva-coder/cold-steel/releases/latest/download/ColdSteel-linux.tar.gz)** e extraia a pasta inteira.
 2. Abra o `ColdSteel.x86_64` que está dentro da pasta `Cold Steel`. Se o sistema não deixar, abra as propriedades dele e marque que pode ser executado, ou use o terminal: `chmod +x ColdSteel.x86_64 && ./ColdSteel.x86_64`.
-3. Na primeira vez ele baixa o resto sozinho (cerca de 1,6 GB) e reinicia. Depois se atualiza sozinho, como no Windows.
+3. Na primeira vez ele baixa o resto sozinho (cerca de 1,7 GB) e reinicia. Depois se atualiza sozinho, como no Windows.
 
 Não precisa de Proton nem de Wine. Quem já usava a versão de Windows pelo Proton deve trocar por esta.
 
