@@ -1,15 +1,56 @@
 # Cold Steel: créditos
 
-De onde veio cada coisa do jogo e com que licença. Conferido em 23 e 24/12/2026.
+De onde veio cada coisa do jogo e com que licença. Conferido em 23, 24 e 25/12/2026.
 
 ## Mapa
-- Modelos, texturas e céu: [Poly Haven](https://polyhaven.com), licença CC0. Céu: `kloofendal_48d_partly_cloudy_puresky`, só nuvens. Lista completa em `ferramentas/baixa_polyhaven.py`.
-- Casas, ruas, passarela, contêineres, vagões, barracas, morro e bairro ao fundo: feitos para o jogo (`arte/mapa_vila.py`, `arte/pecas.py`).
+- Modelos e texturas do cenário: [Poly Haven](https://polyhaven.com), licença CC0. Os principais estão em `ferramentas/baixa_polyhaven.py`; os que entraram depois, na tabela abaixo. O saco de cimento (`cement_bag`) ganhou outro rótulo (`arte/saco.py`).
+- Casas, ruas, passarela, contêineres, vagões e barracas: feitos para o jogo (`arte/mapa_vila.py`, `arte/pecas.py`).
+- Céu: [kloofendal_48d_partly_cloudy_puresky](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky), do [Poly Haven](https://polyhaven.com), licença CC0. Girado, sem o disco do sol e com névoa posta por nós (`arte/ceu.py`).
+- Tralha da rua, frutas, vasos e móveis largados: modelos do Poly Haven, licença CC0, simplificados e juntados num só (`arte/entulho.py`, `arte/entulho_atlas.py`):
+
+| Autor | Modelos |
+|---|---|
+| Alexander Shulha | `bananas` |
+| Amal Kumar | `planter_pot_clay` |
+| Benny Weimer | `television_02` |
+| Georgii Gorbunov | `portable_welding_cart` |
+| Greg Zaal (fotos) e Jenelle van Heerden (modelo) | `namaqualand_stones_01` |
+| James Ray Cock | `bleach_bottle`, `multi_cleaner_bottle`, `potted_plant_04`, `wooden_bucket_02` |
+| Kirill Sannikov | `sofa_02` |
+| Kuutti Siitonen | `wicker_basket_01` |
+| Oliver Harries | `food_apple_01`, `food_avocado_01`, `food_lime_01`, `food_pomegranate_01` |
+| Pacific Penguin | `plastic_crate_03` |
+| PierreB3D | `plastic_crate_01` |
+| Rahul Chaudhary | `plastic_bottle_gallon` |
+| Raven van de Werken | `small_oil_can_01` |
+| Rico Cilliers | `dry_branches_medium_01` |
+| Ulan Cabanilla | `metal_stool_02`, `small_lpg_tank` |
+
+- Na mesma tralha, também do Poly Haven e já na lista de `ferramentas/baixa_polyhaven.py`: `can_rusted`, `cigarette_pack`, `spray_paint_bottles`, `cardboard_box_01`, `rusted_wheel_rim_01` e `wooden_crate_01`.
+- Terra e tijolo que aparecem no desgaste do cenário: texturas `dirt_floor` e `large_red_bricks`, do Poly Haven, CC0.
+- Folhas, manchas, riscos, asfalto e papelão: [ambientCG](https://ambientcg.com), licença CC0:
+  - folhas no chão: `ScatteredLeaves001`, `ScatteredLeaves003` e `ScatteredLeaves007`;
+  - folhas das árvores: `LeafSet024`;
+  - escorridos nas paredes: `Leaking003`, `Leaking006` e `Leaking008`;
+  - remendo de asfalto: `AsphaltDamage001`;
+  - riscos de parede: `GraffitiSet001`;
+  - papelão rasgado: `CardboardSet001`.
+- Placas, cartazes, pichações, grafites e mural: feitos para o jogo (`arte/cartazes.py`), com as letras da seção Letras. Os comércios e eventos são inventados.
+- Casas da borda, árvores, palmeiras, bananeiras, telhas, feira, varais, antenas, fios e paisagem ao fundo: feitos para o jogo (`arte/detalhes.py`, `arte/folhagem.py`, `arte/fundo.py`).
 
 ## Personagens
 - Ferro, Laje, Trilho, Oficina, Sombra e Brasa: modelos gerados no [Tripo](https://www.tripo3d.ai) (plano Pro) a partir de imagens feitas para o jogo. São pessoas inventadas.
-- Personagem montado pelo jogador (corpos, peles, cabelos, roupas, boné, óculos e capacete): [MakeHuman / MPFB](https://static.makehumancommunity.org/mpfb.html) e recursos da comunidade, só os marcados CC0. Autores das peças: equipe MakeHuman; Elvaerwyn e Joel Palmius (camisetas); MRT (suéter, calça e boné); MrGreaterThan (capacete M1); spamrakuen (óculos).
+- Pele dos rostos e braços nus: feitos para o jogo a partir das peles e do corpo do [MakeHuman / MPFB](https://static.makehumancommunity.org/mpfb.html), da equipe MakeHuman (Data Collection AB e outros), liberados em [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Modificados (`arte/roupa/rosto.py`, `braco_nu.py`, `braco_vista.py`).
 - Animações: [Universal Animation Library](https://opengameart.org/content/universal-animation-library), de Quaternius, CC0.
+- Luvas e mangas em primeira pessoa: feitas para o jogo sobre a mão e o braço do [MakeHuman / MPFB](https://static.makehumancommunity.org/mpfb.html), CC0 (`arte/luva_*.py`, `arte/manga_*.py`).
+- Balaclava, lenço e óculos dos personagens prontos: feitos para o jogo (`arte/equip.py`). O resto do equipamento está em "Farda e equipamento", logo abaixo.
+
+### Farda e equipamento
+Peças soltas, encaixadas em cada corpo, simplificadas, assadas em duas imagens comuns e pintadas de novo para o jogo (`arte/roupa/`).
+- Camisas, camiseta e calça: feitas para o jogo. O molde foi traçado sobre o corpo do [MakeHuman / MPFB](https://static.makehumancommunity.org/mpfb.html) (CC0) e o caimento saiu de uma simulação de pano própria (`arte/roupa/molde.py`, `simula.py`).
+- Coletes, bolsas, cinto, capacetes, fone e joelheira: "military_character_kit_1.1 FBX (CC0)" e "Clothing_And_Character_Kit 1.0 FBX (CC0)", de britdawgmasterfunk, no Sketchfab: https://sketchfab.com/3d-models/2d01eba3031f4db48eea8cdcc504b366 e https://sketchfab.com/3d-models/77da31c1350343f9ae2f9ef4cb228b8a. O autor declara CC0; a página marca [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), por isso o nome fica aqui. Modificados.
+- Bota: "Magnum Elite Spider 8.0 boots Photogrammetry", de Nick G. Gizelis: https://sketchfab.com/3d-models/7193384f38024ffd839f0198d9c9d705, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Modificada (simplificada, sem marcas, cor refeita).
+- Tatuagens, recortadas e pintadas na pele: antebraço do Laje, "Saint George Slaying the Dragon", gravura de Albrecht Dürer, acervo do Metropolitan Museum of Art, [CC0](https://creativecommons.org/publicdomain/zero/1.0/): https://commons.wikimedia.org/wiki/File:Saint_George_Slaying_the_Dragon_MET_DP816412.jpg ; antebraço da Brasa, "Filicinae", de Ernst Haeckel (Kunstformen der Natur), domínio público: https://commons.wikimedia.org/wiki/File:Haeckel_Filicinae.jpg
 
 ## Armas
 Modelos gerados no [Tripo](https://www.tripo3d.ai) (plano Pro) a partir das fotos abaixo, que foram recortadas, retocadas ou usadas de base para outra imagem. A foto da SCAR é de uma SCAR-L, alterada. Os modelos que nasceram de foto CC BY-SA (marcadas na tabela) seguem a mesma licença da foto. Nenhum autor ou órgão citado aprova ou participa do jogo.
@@ -55,6 +96,7 @@ Modelos prontos, todos CC0:
 
 ## Feitos para o jogo
 Silenciador, compensador, ponto vermelho, holográfica, bicicleta, skate, seringa, placa, comida, bebida, ícones e texturas de efeito.
+Mira reflex nova (`arte/reflex.py`), cartucho da Kar98 (`arte/bala.py`), pintura, desgaste e gravações das armas (`arte/arma_*.py`), estampas, trama dos tecidos, riscos e madeira (`ferramentas/estampas.py`, `ferramentas/riscos.py`), poças, manchas do chão e cor de filme (`ferramentas/mascaras.py`, `ferramentas/filme.py`).
 
 ## Sons (OpenGameArt, todos CC0)
 - Tiros: [The Free Firearm Sound Library](https://opengameart.org/content/the-free-firearm-sound-library).
@@ -67,7 +109,34 @@ Silenciador, compensador, ponto vermelho, holográfica, bicicleta, skate, sering
 ## Letras
 [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed) e [Saira Stencil One](https://fonts.google.com/specimen/Saira+Stencil+One), licença SIL Open Font 1.1.
 
+Usadas só para pintar placas, cartazes, grafites e papéis em imagem. Os arquivos das fontes não vão no jogo. Todas do [Google Fonts](https://fonts.google.com).
+
+Licença SIL Open Font 1.1:
+
+| Fonte | Autor |
+|---|---|
+| [Alfa Slab One](https://fonts.google.com/specimen/Alfa+Slab+One) | JM Sole |
+| [Anton](https://fonts.google.com/specimen/Anton) | Vernon Adams |
+| [Bangers](https://fonts.google.com/specimen/Bangers) | Vernon Adams |
+| [Bungee](https://fonts.google.com/specimen/Bungee) | David Jonathan Ross |
+| [Chango](https://fonts.google.com/specimen/Chango) | Fontstage |
+| [Knewave](https://fonts.google.com/specimen/Knewave) | Tyler Finck |
+| [Lobster](https://fonts.google.com/specimen/Lobster) | Impallari Type |
+| [Old Standard TT](https://fonts.google.com/specimen/Old+Standard+TT) | Alexey Kryukov |
+| [Oleo Script](https://fonts.google.com/specimen/Oleo+Script) | Soytutype |
+| [Pacifico](https://fonts.google.com/specimen/Pacifico) | Vernon Adams |
+| [Righteous](https://fonts.google.com/specimen/Righteous) | Astigmatic |
+| [Rye](https://fonts.google.com/specimen/Rye) | Nicole Fally (Sorkin Type) |
+| [Shrikhand](https://fonts.google.com/specimen/Shrikhand) | Jonny Pinhorn |
+| [Staatliches](https://fonts.google.com/specimen/Staatliches) | Brian LaRossa e Erica Carras |
+| [Stardos Stencil](https://fonts.google.com/specimen/Stardos+Stencil) | Vernon Adams |
+
+Licença Apache 2.0: [Permanent Marker](https://fonts.google.com/specimen/Permanent+Marker), de Font Diner.
+
 ## Programas
 - [Godot](https://godotengine.org) 4.8, licença MIT.
 - [godot-rust](https://github.com/godot-rust/gdext), licença MPL 2.0.
 - Física: Jolt, licença MIT, dentro do Godot.
+Usados para calcular a luz do mapa. Não vão no jogo.
+- [Open Image Denoise](https://www.openimagedenoise.org) 2.5.1, licença Apache 2.0.
+- [xatlas](https://github.com/jpcy/xatlas), pelo pacote de Python [xatlas](https://github.com/mworchel/xatlas-python) 0.0.11, de Markus Worchel, licença MIT.
